@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Try the DocsIQ file movement demo in your browser or download the Android app.">
+  <meta name="theme-color" content="#0f2a43">
+  <title>DocsIQ Demo — Download and try</title>
+  <style>
+    :root { font-family: system-ui, -apple-system, sans-serif; color: #152d43; background: #f5f7fa; line-height: 1.6; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    header { background: #0f2a43; color: white; padding: 48px 24px 56px; }
+    .wrap { max-width: 920px; margin: auto; }
+    .eyebrow { text-transform: uppercase; letter-spacing: .14em; color: #b5d5ee; font-size: .78rem; font-weight: 650; }
+    h1 { font-size: clamp(2.3rem, 7vw, 3.6rem); line-height: 1.12; margin: 12px 0 18px; letter-spacing: -.04em; }
+    header p { max-width: 650px; color: #d5e3ef; font-size: 1.05rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .button { display: inline-block; padding: 12px 20px; border-radius: 8px; text-decoration: none; font-weight: 650; background: white; color: #0f2a43; }
+    .button.secondary { background: transparent; color: white; border: 1px solid #7c9ab3; }
+    .button:focus-visible, a:focus-visible { outline: 3px solid #efb63f; outline-offset: 4px; }
+    main { padding: 32px 24px 48px; }
+    section { background: white; padding: clamp(20px, 4vw, 32px); border: 1px solid #dce4ec; border-radius: 12px; margin-bottom: 20px; }
+    h2 { margin: 0 0 10px; font-size: 1.35rem; }
+    p { margin: 0 0 14px; }
+    .scroll { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; font-size: .94rem; }
+    th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid #e5ebf0; white-space: nowrap; }
+    th { background: #f5f7fa; font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; }
+    code { background: #eef3f7; padding: 3px 6px; border-radius: 4px; font-size: .93em; }
+    ol { padding-left: 22px; margin-bottom: 0; }
+    li { padding: 4px 0; }
+    .muted { color: #607185; font-size: .88rem; }
+    footer { text-align: center; padding: 0 24px 32px; color: #607185; font-size: .85rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="eyebrow">Chandrapur Zilla Parishad workflow demonstration</div>
+      <h1>Follow the file.<br>At every desk.</h1>
+      <p>Register a file, attach its QR label, and pass it between officers. Sign in on separate devices to see each handoff arrive in the next person's inbox.</p>
+      <div class="actions">
+        <a class="button" href="app/">Open the web demo</a>
+        <a class="button secondary" href="https://github.com/AniketRB/fileiq-demo/releases/latest/download/DocsIQ-Demo.apk">Download Android APK</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section aria-labelledby="accounts">
+      <h2 id="accounts">Choose your demo account</h2>
+      <p>Each participant signs in with a different account. Both versions share the same files. An internet connection is required.</p>
+      <div class="scroll">
+        <table>
+          <thead><tr><th scope="col">Role</th><th scope="col">Username</th><th scope="col">Password</th></tr></thead>
+          <tbody>
+            <tr><td>Front Desk / Registry</td><td><code>admin.desk</code></td><td><code>admin123</code></td></tr>
+            <tr><td>Works Officer A — Anil</td><td><code>anil.works</code></td><td><code>user123</code></td></tr>
+            <tr><td>Works Officer B — Suresh</td><td><code>suresh.works</code></td><td><code>user123</code></td></tr>
+            <tr><td>Works HOD</td><td><code>works.hod</code></td><td><code>hod123</code></td></tr>
+            <tr><td>Education Officer — Kavita</td><td><code>kavita.edu</code></td><td><code>user123</code></td></tr>
+            <tr><td>Health Officer — Sunita</td><td><code>sunita.health</code></td><td><code>user123</code></td></tr>
+            <tr><td>CEO</td><td><code>ceo.admin</code></td><td><code>admin123</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="muted" style="margin-top:16px;margin-bottom:0">This is a shared demonstration with fictional users and records. Please use made-up applicant details and sample papers.</p>
+    </section>
+    <section aria-labelledby="try">
+      <h2 id="try">Try a school roof repair request</h2>
+      <ol>
+        <li>Front Desk registers an application and prints its QR label. Attach it to the sample physical file.</li>
+        <li>Dispatch to Education, then forward to a Works officer. At each desk, scan the label and acknowledge receipt.</li>
+        <li>Exchange the file between Works officers. Return it to a previous holder when a paper needs clarification.</li>
+        <li>Forward to the Works HOD, then to the CEO. The CEO can return it or approve and archive it.</li>
+        <li>Use the CEO's Track screen to show the file's current holder and complete movement history.</li>
+      </ol>
+    </section>
+    <section aria-labelledby="install">
+      <h2 id="install">Install on Android</h2>
+      <p>Download the APK above, open it on your Android phone, and allow installation from your browser when Android asks. Open <strong>DocsIQ Demo</strong> and sign in with one of the accounts above.</p>
+      <p class="muted" style="margin-bottom:0">For the web version, open the demo link in a mobile browser and allow camera access when scanning a QR label. Keep the same label with the physical file throughout its journey.</p>
+    </section>
+  </main>
+  <footer>DocsIQ Demo · A file movement demonstration. The sample routes are illustrative.</footer>
+</body>
+</html>
