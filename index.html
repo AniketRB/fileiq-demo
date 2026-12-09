@@ -22,6 +22,7 @@
     main { padding: 32px 24px 48px; }
     section { background: white; padding: clamp(20px, 4vw, 32px); border: 1px solid #dce4ec; border-radius: 12px; margin-bottom: 20px; }
     h2 { margin: 0 0 10px; font-size: 1.35rem; }
+    h3 { margin: 24px 0 8px; font-size: 1.05rem; }
     p { margin: 0 0 14px; }
     .scroll { overflow-x: auto; }
     table { border-collapse: collapse; width: 100%; font-size: .94rem; }
@@ -49,18 +50,53 @@
   <main class="wrap">
     <section aria-labelledby="accounts">
       <h2 id="accounts">Choose your demo account</h2>
-      <p>Each participant signs in with a different account. Both versions share the same files. An internet connection is required.</p>
+      <p>All 17 original accounts are available below, including four officers and one HOD in each department. Each participant signs in with a different account. Both versions share the same files. An internet connection is required.</p>
+      <h3>Administration and Registry <span class="muted">(2 accounts)</span></h3>
       <div class="scroll">
         <table>
-          <thead><tr><th scope="col">Role</th><th scope="col">Username</th><th scope="col">Password</th></tr></thead>
+          <thead><tr><th scope="col">Name</th><th scope="col">Role</th><th scope="col">Desk</th><th scope="col">Username</th><th scope="col">Password</th></tr></thead>
           <tbody>
-            <tr><td>Front Desk / Registry</td><td><code>admin.desk</code></td><td><code>admin123</code></td></tr>
-            <tr><td>Works Officer A — Anil</td><td><code>anil.works</code></td><td><code>user123</code></td></tr>
-            <tr><td>Works Officer B — Suresh</td><td><code>suresh.works</code></td><td><code>user123</code></td></tr>
-            <tr><td>Works HOD</td><td><code>works.hod</code></td><td><code>hod123</code></td></tr>
-            <tr><td>Education Officer — Kavita</td><td><code>kavita.edu</code></td><td><code>user123</code></td></tr>
-            <tr><td>Health Officer — Sunita</td><td><code>sunita.health</code></td><td><code>user123</code></td></tr>
-            <tr><td>CEO</td><td><code>ceo.admin</code></td><td><code>admin123</code></td></tr>
+            <tr><td>CEO</td><td>Chief Executive Officer</td><td>CEO Office</td><td><code>ceo.admin</code></td><td><code>admin123</code></td></tr>
+            <tr><td>Front Desk</td><td>Registry and Intake</td><td>Registry Counter</td><td><code>admin.desk</code></td><td><code>admin123</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Works <span class="muted">(5 accounts)</span></h3>
+      <div class="scroll">
+        <table>
+          <thead><tr><th scope="col">Name</th><th scope="col">Role</th><th scope="col">Desk</th><th scope="col">Username</th><th scope="col">Password</th></tr></thead>
+          <tbody>
+            <tr><td>Anil Deshmukh</td><td>Works Officer</td><td>Desk 1, Room 12</td><td><code>anil.works</code></td><td><code>user123</code></td></tr>
+            <tr><td>Suresh Pawar</td><td>Works Officer</td><td>Desk 2, Room 12</td><td><code>suresh.works</code></td><td><code>user123</code></td></tr>
+            <tr><td>Priya Joshi</td><td>Works Officer</td><td>Desk 3, Room 14</td><td><code>priya.works</code></td><td><code>user123</code></td></tr>
+            <tr><td>Vikram Shinde</td><td>Works Officer</td><td>Desk 4, Room 14</td><td><code>vikram.works</code></td><td><code>user123</code></td></tr>
+            <tr><td>R. K. Gaikwad</td><td>HOD, Works</td><td>HOD Cabin, First Floor</td><td><code>works.hod</code></td><td><code>hod123</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Education <span class="muted">(5 accounts)</span></h3>
+      <div class="scroll">
+        <table>
+          <thead><tr><th scope="col">Name</th><th scope="col">Role</th><th scope="col">Desk</th><th scope="col">Username</th><th scope="col">Password</th></tr></thead>
+          <tbody>
+            <tr><td>Kavita More</td><td>Education Officer</td><td>Desk 1, Room 21</td><td><code>kavita.edu</code></td><td><code>user123</code></td></tr>
+            <tr><td>Nitin Raut</td><td>Education Officer</td><td>Desk 2, Room 21</td><td><code>nitin.edu</code></td><td><code>user123</code></td></tr>
+            <tr><td>Sneha Kulkarni</td><td>Education Officer</td><td>Desk 3, Room 22</td><td><code>sneha.edu</code></td><td><code>user123</code></td></tr>
+            <tr><td>Rahul Jadhav</td><td>Education Officer</td><td>Desk 4, Room 22</td><td><code>rahul.edu</code></td><td><code>user123</code></td></tr>
+            <tr><td>Dr. S. Kulkarni</td><td>HOD, Education</td><td>HOD Cabin, First Floor</td><td><code>edu.hod</code></td><td><code>hod123</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Health <span class="muted">(5 accounts)</span></h3>
+      <div class="scroll">
+        <table>
+          <thead><tr><th scope="col">Name</th><th scope="col">Role</th><th scope="col">Desk</th><th scope="col">Username</th><th scope="col">Password</th></tr></thead>
+          <tbody>
+            <tr><td>Sunita Wagh</td><td>Health Officer</td><td>Desk 1, Room 31</td><td><code>sunita.health</code></td><td><code>user123</code></td></tr>
+            <tr><td>Mahesh Thakre</td><td>Health Officer</td><td>Desk 2, Room 31</td><td><code>mahesh.health</code></td><td><code>user123</code></td></tr>
+            <tr><td>Pooja Kale</td><td>Health Officer</td><td>Desk 3, Room 32</td><td><code>pooja.health</code></td><td><code>user123</code></td></tr>
+            <tr><td>Amit Chavan</td><td>Health Officer</td><td>Desk 4, Room 32</td><td><code>amit.health</code></td><td><code>user123</code></td></tr>
+            <tr><td>Dr. Anjali Bhoyar</td><td>HOD, Health</td><td>HOD Cabin, First Floor</td><td><code>health.hod</code></td><td><code>hod123</code></td></tr>
           </tbody>
         </table>
       </div>
